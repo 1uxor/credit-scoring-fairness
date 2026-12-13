@@ -1,0 +1,62 @@
+{
+  "logistic": {
+    "Overall": {
+      "AUC": 0.754,
+      "Gini": 0.508,
+      "KS": 0.388,
+      "Brier": 0.0682
+    },
+    "Thin-file": {
+      "AUC": 0.7286,
+      "Gini": 0.4571,
+      "KS": 0.3412,
+      "Brier": 0.0839
+    },
+    "Bureau-history": {
+      "AUC": 0.7571,
+      "Gini": 0.5142,
+      "KS": 0.3938,
+      "Brier": 0.0656
+    }
+  },
+  "lightgbm": {
+    "Overall": {
+      "AUC": 0.7712,
+      "Gini": 0.5424,
+      "KS": 0.4089,
+      "Brier": 0.1867
+    },
+    "Thin-file": {
+      "AUC": 0.7542,
+      "Gini": 0.5084,
+      "KS": 0.39,
+      "Brier": 0.2322
+    },
+    "Bureau-history": {
+      "AUC": 0.7729,
+      "Gini": 0.5457,
+      "KS": 0.4097,
+      "Brier": 0.1792
+    }
+  },
+  "xgboost": {
+    "Overall": {
+      "AUC": 0.7703,
+      "Gini": 0.5406,
+      "KS": 0.4063,
+      "Brier": 0.1844
+    },
+    "Thin-file": {
+      "AUC": 0.7519,
+      "Gini": 0.5037,
+      "KS": 0.3905,
+      "Brier": 0.23
+    },
+    "Bureau-history": {
+      "AUC": 0.7723,
+      "Gini": 0.5447,
+      "KS": 0.4084,
+      "Brier": 0.1769
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "logistic": {
+    "Gender": {
+      "demographic_parity_diff": 0.3425,
+      "equalized_odds_diff": 0.6106,
+      "group_metrics": {
+        "acceptance_rate": {
+          "Female": 0.8425139848634419,
+          "Male": 0.7163647918652685,
+          "Unknown": 0.5
+        },
+        "false_rejection_rate": {
+          "Female": 0.1358282338792402,
+          "Male": 0.2464968152866242,
+          "Unknown": 0.5
+        }
+      }
+    },
+    "Age_Group": {
+      "demographic_parity_diff": 0.3017,
+      "equalized_odds_diff": 0.3835,
+      "group_metrics": {
+        "acceptance_rate": {
+          "30-45": 0.781985670419652,
+          "45-60": 0.8671036565773408,
+          "60+": 0.9038249356381023,
+          "<30": 0.6021325209444022
+        },
+        "false_rejection_rate": {
+          "30-45": 0.1865777358045095,
+          "45-60": 0.11180081384923098,
+          "60+": 0.08569212873206669,
+          "<30": 0.36181943487250173
+        }
+      }
+    },
+    "Thin_File": {
+      "demographic_parity_diff": 0.0684,
+      "equalized_odds_diff": 0.0625,
+      "group_metrics": {
+        "acceptance_rate": {
+          "Bureau-history": 0.809158184527568,
+          "Thin-file": 0.7407407407407407
+        },
+        "false_rejection_rate": {
+          "Bureau-history": 0.1640659220324135,
+          "Thin-file": 0.2265531914893617
+        }
+      }
+    }
+  },
+  "lightgbm": {
+    "Gender": {
+      "demographic_parity_diff": 0.2788,
+      "equalized_odds_diff": 0.6517,
+      "group_metrics": {
+        "acceptance_rate": {
+          "Female": 0.840539651201053,
+          "Male": 0.721194788687639,
+          "Unknown": 1.0
+        },
+        "false_rejection_rate": {
+          "Female": 0.13579286194333415,
+          "Male": 0.2364472753007785,
+          "Unknown": 0.0
+        }
+      }
+    },
+    "Age_Group": {
+      "demographic_parity_diff": 0.273,
+      "equalized_odds_diff": 0.3997,
+      "group_metrics": {
+        "acceptance_rate": {
+          "30-45": 0.7638312772719926,
+          "45-60": 0.8601632285842812,
+          "60+": 0.926627436557558,
+          "<30": 0.6536176694592536
+        },
+        "false_rejection_rate": {
+          "30-45": 0.2011568882068233,
+          "45-60": 0.11600800055176219,
+          "60+": 0.06281504459092671,
+          "<30": 0.30427291523087524
+        }
+      }
+    },
+    "Thin_File": {
+      "demographic_parity_diff": 0.1006,
+      "equalized_odds_diff": 0.0921,
+      "group_metrics": {
+        "acceptance_rate": {
+          "Bureau-history": 0.8140832975525977,
+          "Thin-file": 0.7134986225895317
+        },
+        "false_rejection_rate": {
+          "Bureau-history": 0.15656482698204116,
+          "Thin-file": 0.24868085106382978
+        }
+      }
+    }
+  },
+  "xgboost": {
+    "Gender": {
+      "demographic_parity_diff": 0.3416,
+      "equalized_odds_diff": 0.6436,
+      "group_metrics": {
+        "acceptance_rate": {
+          "Female": 0.8415926291543271,
+          "Male": 0.7188433428662218,
+          "Unknown": 0.5
+        },
+        "false_rejection_rate": {
+          "Female": 0.1345902161225284,
+          "Male": 0.2399858457183298,
+          "Unknown": 0.5
+        }
+      }
+    },
+    "Age_Group": {
+      "demographic_parity_diff": 0.2805,
+      "equalized_odds_diff": 0.3952,
+      "group_metrics": {
+        "acceptance_rate": {
+          "30-45": 0.7651241717394818,
+          "45-60": 0.860420281472913,
+          "60+": 0.9279146745126885,
+          "<30": 0.6473724295506473
+        },
+        "false_rejection_rate": {
+          "30-45": 0.2003305394876638,
+          "45-60": 0.11607697082557418,
+          "60+": 0.06107018224117875,
+          "<30": 0.3109924190213646
+        }
+      }
+    },
+    "Thin_File": {
+      "demographic_parity_diff": 0.099,
+      "equalized_odds_diff": 0.1008,
+      "group_metrics": {
+        "acceptance_rate": {
+          "Bureau-history": 0.8137296996943905,
+          "Thin-file": 0.7147229874502602
+        },
+        "false_rejection_rate": {
+          "Bureau-history": 0.157386114761279,
+          "Thin-file": 0.246468085106383
+        }
+      }
+    }
+  },
+  "mitigation": {
+    "before": {
+      "AUC": 0.7712,
+      "DPD_thin_file": 0.1006,
+      "EOD_thin_file": 0.0921
+    },
+    "after_ThresholdOptimizer": {
+      "accuracy": 0.7127,
+      "balanced_accuracy": 0.7003,
+      "DPD_thin_file": 0.0015,
+      "EOD_thin_file": 0.0291
+    }
+  }
+}
